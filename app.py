@@ -8,7 +8,7 @@ import streamlit as st
 st.set_page_config(page_title="Data Pilot", layout="wide")
 st.title("Data Pilot — Análise Inteligente de Vendas")
 
-CSV_PATH = "data_processed/sales_clean_camile.csv"
+CSV_PATH = "sales_clean_camile.csv"
 df = pd.read_csv(CSV_PATH, sep=";", decimal=",")
 df["data"] = pd.to_datetime(df["data"], errors="coerce")
 
